@@ -10,8 +10,15 @@
     <!-- Library metadata. Publishing is NOT authorized for V1. -->
     <IsPackable>true</IsPackable>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
-    <Version>1.0.0-alpha</Version>
+    <Version>1.0.0-rc.1</Version>
     <PackageValidationBaselineVersion></PackageValidationBaselineVersion>
+    <Authors>Sameer Anand</Authors>
+    <Copyright>Copyright © 2026</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/sameeranand2711/StrongCrypt</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/sameeranand2711/StrongCrypt</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>encryption;aes;gcm;cryptography;security</PackageTags>
 
     <!-- Production code is audited: keep analyzer coverage strict. -->
     <AnalysisMode>Recommended</AnalysisMode>
