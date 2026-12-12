@@ -12,7 +12,7 @@
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
     <Version>1.0.0-rc.1</Version>
     <PackageValidationBaselineVersion></PackageValidationBaselineVersion>
-    <Authors>StrongCrypt Contributors</Authors>
+    <Authors>Sameer Anand</Authors>
     <Copyright>Copyright © 2026</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/sameeranand2711/StrongCrypt</PackageProjectUrl>
